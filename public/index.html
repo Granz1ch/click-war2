@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Click Wars — Legendary Click Arena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stars-bg" id="starsBg"></div>
+
+<header class="hero-header">
+  <nav class="nav-glass">
+    <a href="#" class="logo">⚔ Click Wars</a>
+    <div class="nav-links">
+      <a href="#rooms">Rooms</a>
+      <a href="#register">Join</a>
+    </div>
+  </nav>
+  <div class="hero-content">
+    <h1 class="hero-title">Click Wars</h1>
+    <p class="hero-sub">Create your realm. Click to grow. Hatch exclusive pets. Rule the stars.</p>
+    <a href="#register" class="cta-glass">Enter Arena</a>
+  </div>
+  <img src="assets/hero-cosmos.jpg" alt="" class="hero-img">
+</header>
+
+<main>
+  <section id="register" class="section-glass">
+    <h2>Become a Warrior</h2>
+    <div class="form-row">
+      <input id="regUsername" placeholder="Warrior Name" class="input-glass">
+      <input id="regEmail" placeholder="Email" type="email" class="input-glass">
+      <input id="regPassword" placeholder="Password" type="password" class="input-glass">
+      <button onclick="register()" class="btn-glass">Register</button>
+    </div>
+    <p>Already registered? <a href="#" onclick="showLogin()" class="link-gold">Log In</a></p>
+  </section>
+
+  <section id="login" class="section-glass" style="display:none;">
+    <h2>Log In</h2>
+    <div class="form-row">
+      <input id="loginUsername" placeholder="Username" class="input-glass">
+      <input id="loginPassword" placeholder="Password" type="password" class="input-glass">
+      <button onclick="login()" class="btn-glass">Enter</button>
+    </div>
+    <p><a href="#" onclick="showRegister()" class="link-gold">Back to Register</a></p>
+  </section>
+
+  <section id="rooms" class="section-glass">
+    <h2>Realms</h2>
+    <div id="roomsGrid" class="cards-grid"></div>
+  </section>
+</main>
+
+<footer class="footer-glass">
+  <p>© Click Wars Arena. All rights reserved.</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+/* Click Wars — Elegant Modern Design */
+:root {
+  --gold: linear-gradient(135deg, #FFD700 0%, #FFA500 50%, #FF8C00 100%);
+  --gold-solid: #FFD700;
+  --navy: #0a0e17;
+  --navy-light: #13182b;
+  --navy-card: rgba(19, 24, 43, 0.75);
+  --text: #f0e6d2;
+  --text-dim: #a89aa0;
+  --glass-border: rgba(255, 215, 0, 0.15);
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-editorial: 'Cormorant Garamond', serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--navy);
+  color: var(--text);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.stars-bg {
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(circle at 20% 30%, rgba(255,215,0,0.04) 0%, transparent 50%),
+              radial-gradient(circle at 80% 70%, rgba(255,140,0,0.06) 0%, transparent 50%),
+              radial-gradient(circle at 50% 50%, rgba(255,215,0,0.03) 0%, transparent 70%);
+}
+
+/* Navigation */
+.nav-glass {
+  position: fixed; top: 20px; left: 50%; transform: translateX(-50%);
+  width: 92%; max-width: 1200px; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 28px; border-radius: 20px;
+  background: rgba(10,14,23,0.7); backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+.logo { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--gold-solid); text-decoration: none; letter-spacing: -0.02em; }
+.nav-links a { color: var(--text-dim); text-decoration: none; margin-left: 24px; font-size: 0.9rem; transition: color 0.3s; }
+.nav-links a:hover { color: var(--gold-solid); }
+
+/* Hero */
+.hero-header {
+  position: relative; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; z-index: 1;
+}
+.hero-img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.35; z-index: 0; filter: grayscale(30%) contrast(110%);
+}
+.hero-content {
+  position: relative; z-index: 2; text-align: center; padding: 140px 24px 0; max-width: 900px;
+}
+.hero-title {
+  font-family: var(--font-display); font-size: clamp(4rem, 12vw, 8rem); font-weight: 900; letter-spacing: -0.05em; line-height: 0.9;
+  background: var(--gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  text-shadow: 0 0 80px rgba(255,215,0,0.2);
+}
+.hero-sub {
+  font-family: var(--font-editorial); font-size: 1.3rem; color: var(--text-dim); margin-top: 24px; font-style: italic; letter-spacing: 0.02em;
+}
+.cta-glass {
+  display: inline-block; margin-top: 40px; padding: 16px 48px; border-radius: 50px; border: 1px solid var(--glass-border); background: rgba(255,215,0,0.08); color: var(--gold-solid); text-decoration: none; font-weight: 600; letter-spacing: 0.05em; transition: all 0.3s; box-shadow: 0 0 30px rgba(255,215,0,0.15);
+}
+.cta-glass:hover { background: rgba(255,215,0,0.2); box-shadow: 0 0 50px rgba(255,215,0,0.3); transform: translateY(-2px); }
+
+/* Sections */
+.section-glass {
+  position: relative; z-index: 2; margin: 120px auto; max-width: 1200px; padding: 60px 32px; border-radius: 28px;
+  background: var(--navy-card); border: 1px solid var(--glass-border); backdrop-filter: blur(24px);
+  box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+}
+.section-glass h2 {
+  font-family: var(--font-display); font-size: 2.5rem; color: var(--gold-solid); margin-bottom: 32px; letter-spacing: -0.03em;
+}
+
+/* Forms */
+.form-row { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.input-glass {
+  flex: 1; min-width: 220px; padding: 14px 20px; border-radius: 14px; border: 1px solid rgba(255,215,0,0.15); background: rgba(255,255,255,0.03); color: var(--text); font-family: var(--font-body); font-size: 0.95rem; outline: none; transition: border-color 0.3s, box-shadow 0.3s;
+}
+.input-glass:focus { border-color: var(--gold-solid); box-shadow: 0 0 20px rgba(255,215,0,0.15); }
+.btn-glass {
+  padding: 14px 32px; border-radius: 14px; border: 1px solid var(--glass-border); background: linear-gradient(135deg, rgba(255,215,0,0.15), rgba(255,140,0,0.25)); color: var(--gold-solid); font-family: var(--font-display); font-weight: 700; font-size: 1rem; cursor: pointer; transition: all 0.3s; box-shadow: 0 0 20px rgba(255,215,0,0.1);
+}
+.btn-glass:hover { background: linear-gradient(135deg, rgba(255,215,0,0.25), rgba(255,140,0,0.35)); box-shadow: 0 0 30px rgba(255,215,0,0.25); transform: translateY(-2px); }
+
+/* Cards */
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+.card-glass {
+  padding: 28px; border-radius: 20px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,215,0,0.1); transition: all 0.3s; position: relative; overflow: hidden;
+}
+.card-glass::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gold); opacity: 0.7;
+}
+.card-glass:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.4); border-color: rgba(255,215,0,0.3); }
+.card-glass h3 { font-family: var(--font-display); font-size: 1.4rem; color: var(--text); margin-bottom: 8px; }
+.card-glass .tag-label { display: inline-block; padding: 4px 12px; border-radius: 50px; background: rgba(255,215,0,0.08); color: var(--gold-solid); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.card-glass .meta { color: var(--text-dim); font-size: 0.85rem; margin-top: 12px; }
+
+/* Footer */
+.footer-glass { position: relative; z-index: 2; text-align: center; padding: 60px 24px; border-top: 1px solid var(--glass-border); background: rgba(10,14,23,0.9); color: var(--text-dim); font-size: 0.85rem; }
+
+/* Link gold */
+.link-gold { color: var(--gold-solid); text-decoration: none; border-bottom: 1px solid rgba(255,215,0,0.3); transition: border-color 0.3s; }
+.link-gold:hover { border-color: var(--gold-solid); }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-glass { width: 96%; padding: 10px 16px; }
+  .hero-title { font-size: 4rem; }
+  .form-row { flex-direction: column; }
+  .cards-grid { grid-template-columns: 1fr; }
+}
