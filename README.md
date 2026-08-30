@@ -29,7 +29,7 @@ Server runs at `http://localhost:3001`.
 | Field | Value |
 |---|---|
 | Username | `Granz1` |
-| Password | `157816Nefo` |
+| Password | `*******` |
 | Admin Color | `#FFD700` (Gold) |
 | Admin Font | `Playfair Display` |
 
